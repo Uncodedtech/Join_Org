@@ -1,6 +1,6 @@
 # Join the Organization
 
-Please add {Your name} and {Your Github Profile Username} and submit your PR. <br>
+Please add {Your name} and {your Github Profile Username} and submit your PR. <br>
 
 For example: <br>
 
@@ -43,10 +43,10 @@ Members of the organization : <br>
 * Ritvik Shukla [shuklaritvik06]
 * Easwaran S [varunwho]
 * Subhampreet Mohanty [Subhampreet]
-* Sourav Bera [Zeo-shark]
+* Sourav Bera [ZeosharK]
 * Aayush Jain [aayush89890]
 * Tran Nguyen Thuong Truong [thuongtruong1009]
-* Molese [m0lese]
+* M0lese [m0lese]
 * Jyoti prakash Rout [jyoti-prakash-rout]
 * Komal s .[komalswami]
 * Susmita Dey [Susmita-Dey]
@@ -54,3 +54,4 @@ Members of the organization : <br>
 * Bikram Ghuku[Bikram-ghuku]
 * Tamal Das [IAmTamal]
 * Subham Surana [Neklaustares-tPtwP]
+* Mohan Aditya [adityajai119]
